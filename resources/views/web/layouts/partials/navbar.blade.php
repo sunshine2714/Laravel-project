@@ -46,7 +46,6 @@
                     </li>
 
                 @endguest
-
                 @auth
                     <!-- Login -->
                     <li class="login">

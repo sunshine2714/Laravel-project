@@ -30,7 +30,6 @@
             <!-- Link List -->
             <ul class="link-list">
                 @guest
-
                     <!-- Login -->
                     <li class="login">
                         <a href="{{ route('login') }}">
